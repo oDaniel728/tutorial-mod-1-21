@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "tutorialmod",
+	"version": "1.0.0",
+	"name": "Tutorial Mod",
+	"description": "Learning how to make a mod with Fabric!",
+	"authors": [
+		"oDaniel728"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/tutorialmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.odaniel.tutorialmod.TutorialMod"
+		],
+		"fabric-datagen": [
+			"net.odaniel.tutorialmod.TutorialModDataGenerator"
+		],
+		"client": [
+			"net.odaniel.tutorialmod.TutorialModClient"
+		]
+	},
+	"mixins": [
+		"tutorialmod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
